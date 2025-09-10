@@ -1,0 +1,39 @@
+.header {
+    background-color: green;
+    height: 10vh;
+    padding-left: 70px;
+    padding-right: 70px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-bar {
+    width: 280px;
+    display: grid;
+    grid-template-columns: 70px 70px 70px 70px;
+    justify-items: center;
+}
+
+.header p {
+    color: white;
+    font-size: 30px;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.15s;
+}
+
+.header a:hover {
+    color: lightgrey;
+    opacity: 0.7;
+}
+
+.header a:active {
+    opacity: 0.3;
+}
